@@ -12,7 +12,7 @@ export default function FloatingContactButtons() {
     <div className="fixed bottom-6 right-6 flex flex-col gap-5 z-50">
 
       {/* Nút Zalo */}
-      <Link
+      <a
         href={zaloUrl}
         target="_blank"
         rel="noopener noreferrer"
@@ -38,10 +38,10 @@ export default function FloatingContactButtons() {
             fill="#fff"
           />
         </svg>
-      </Link>
+      </a>
 
       {/* Nút Facebook */}
-      <Link
+      <a
         href="https://www.facebook.com/duyphamk3/"
         target="_blank"
         rel="noopener noreferrer"
@@ -60,12 +60,12 @@ export default function FloatingContactButtons() {
         >
           <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
         </svg>
-      </Link>
+      </a>
 
       {/* Nút Hotline */}
       <div className="relative">
         <div className="absolute inset-0 bg-red-500 rounded-full animate-ping opacity-60"></div>
-        <Link
+        <a
           href={`tel:${phoneNumber}`}
           className="relative group flex items-center justify-center w-14 h-14 bg-[#FF3B30] text-white rounded-full shadow-lg hover:shadow-xl hover:scale-110 hover:bg-[#ff5247] transition-all duration-300 ease-in-out"
           aria-label="Gọi Hotline"
@@ -74,7 +74,7 @@ export default function FloatingContactButtons() {
             Gọi {phoneNumber}
           </span>
           <Phone size={26} className="animate-pulse" />
-        </Link>
+        </a>
       </div>
     </div>
   );
