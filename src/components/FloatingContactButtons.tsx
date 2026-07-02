@@ -4,7 +4,7 @@ import React from "react";
 import { Phone } from "lucide-react";
 
 export default function FloatingContactButtons() {
-  const phoneNumber = "0367647419";
+  const phoneNumber = "0775343282";
   const zaloUrl = `https://zalo.me/${phoneNumber}`;
 
   return (
